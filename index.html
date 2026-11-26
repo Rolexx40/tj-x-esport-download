@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Download TJX E-SPORT for Android. Explore tournaments, player profiles and leaderboard.">
+<meta name="theme-color" content="#0b1020">
+<title>TJX E-SPORT | Download</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#24134c,#0b1020 55%);color:#f8fafc;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh;display:grid;place-items:center;padding:24px}
+.wrap{width:min(100%,780px)}.card{background:#171d32;border:1px solid #303957;border-radius:24px;padding:clamp(24px,5vw,44px);box-shadow:0 20px 70px #0006;text-align:center}
+.logo{width:96px;height:96px;margin:0 auto 18px;border-radius:25px;background:linear-gradient(135deg,#7c3aed,#3b82f6);display:grid;place-items:center;font-weight:900;font-size:28px;letter-spacing:-1px;box-shadow:0 10px 35px #7c3aed55}
+.pill{display:inline-block;color:#a5b4fc;background:#25294a;padding:7px 12px;border-radius:999px;font-size:13px}h1{font-size:clamp(30px,7vw,48px);margin:14px 0 10px;letter-spacing:-1px}p{color:#bac4d8;line-height:1.65}.btn{display:inline-block;margin:20px 0 8px;padding:15px 25px;border-radius:14px;background:#7c3aed;color:white;text-decoration:none;font-weight:800;font-size:17px;box-shadow:0 8px 24px #7c3aed55}.btn:hover{background:#6d28d9}.small{font-size:13px;color:#9ca3af}.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:28px 0}.feature{padding:15px;border-radius:16px;background:#10172a;border:1px solid #28334f;color:#dbe4f4}.foot{margin-top:22px;color:#8d9ab3;font-size:12px}.notice{background:#332b1b;border:1px solid #7b5b24;color:#f5d28a;padding:12px;border-radius:12px;font-size:13px;text-align:left}
+</style>
+</head>
+<body><main class="wrap"><section class="card">
+<div class="logo" aria-label="TJX E-SPORT logo">TJX</div>
+<span class="pill">ANDROID APP</span>
+<h1>TJX E-SPORT</h1>
+<p>Your gaming hub. Explore tournaments, manage your player profile and check the leaderboard.</p>
+<div class="features"><div class="feature">🏆 Tournament hub</div><div class="feature">👤 Player profile</div><div class="feature">📊 Leaderboard</div></div>
+<a class="btn" id="download" href="#" aria-disabled="true">⬇ Download APK</a>
+<p class="small" id="file-note">Download link will be added before publishing.</p>
+<div class="notice">Only install APK files from sources you trust. Android may ask you to allow installation from your browser or file manager.</div>
+</section><p class="foot" style="text-align:center">© TJX E-SPORT · Official download page</p></main>
+<script>
+// Replace APK_URL with your publicly accessible APK link before publishing.
+const APK_URL = "APK_URL";
+const btn=document.getElementById("download"),note=document.getElementById("file-note");
+if(APK_URL!=="APK_URL" && APK_URL.startsWith("https://")){btn.href=APK_URL;btn.removeAttribute("aria-disabled");note.textContent="Android APK · Download from the official link";}
+else{btn.addEventListener("click",e=>{e.preventDefault();alert("The APK download link has not been set yet.");});}
+</script></body></html>
