@@ -20,13 +20,13 @@
 <p>Your gaming hub. Explore tournaments, manage your player profile and check the leaderboard.</p>
 <div class="features"><div class="feature">🏆 Tournament hub</div><div class="feature">👤 Player profile</div><div class="feature">📊 Leaderboard</div></div>
 <a class="btn" id="download" href="#" aria-disabled="true">⬇ Download APK</a>
-<p class="small" id="file-note">Download link will be added before publishing.</p>
+<p class="small" id="file-note">Android APK · Download from the official link</p>
 <div class="notice">Only install APK files from sources you trust. Android may ask you to allow installation from your browser or file manager.</div>
 </section><p class="foot" style="text-align:center">© TJX E-SPORT · Official download page</p></main>
 <script>
 // Replace APK_URL with your publicly accessible APK link before publishing.
-const APK_URL = "APK_URL";
+const APK_URL = "https://github.com/Rolexx40/tj-x-esport-download/raw/main/TJXE-SPORTS-debug.apk?download=1";
 const btn=document.getElementById("download"),note=document.getElementById("file-note");
 if(APK_URL!=="APK_URL" && APK_URL.startsWith("https://")){btn.href=APK_URL;btn.removeAttribute("aria-disabled");note.textContent="Android APK · Download from the official link";}
-else{btn.addEventListener("click",e=>{e.preventDefault();alert("The APK download link has not been set yet.");});}
+else{btn.href=APK_URL;btn.removeAttribute("aria-disabled");}
 </script></body></html>
