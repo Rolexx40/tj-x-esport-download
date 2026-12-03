@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/Rolexx40/tj-x-esport-download/raw/main/TJXE-SPORTS-v1.2.apk?download=1",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/Rolexx40/tj-x-esport-download/raw/main/TJXE-SPORTS-v1.3.apk?download=1",
   "forceUpdate": false,
-  "releaseNotes": "TJX E-SPORT Version 1.2 - Update system improvement"
+  "releaseNotes": "TJX E-SPORT Version 1.3 - New dashboard, bottom navigation and UI improvements"
 }
