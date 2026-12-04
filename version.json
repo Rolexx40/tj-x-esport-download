@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/Rolexx40/tj-x-esport-download/raw/main/TJXE-SPORTS-v1.4.apk?download=1",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/Rolexx40/tj-x-esport-download/raw/refs/heads/main/TJXE-SPORTS-v1.5.apk",
   "forceUpdate": false,
-  "releaseNotes": "TJX E-SPORT 1.4 - Profile UID fix and Daily Bonus removal"
+  "releaseNotes": "TJX E-SPORT 1.5 - Help Center and Contact Support"
 }
